@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Generated output (keep folder placeholders)
+reports/*.json
+reports/*.html
+logs/*.log
+!reports/.gitkeep
+!logs/.gitkeep
